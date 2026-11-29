@@ -44,5 +44,7 @@
   "WFC (US Stock 1D)|EXIT|2026-11-27": true,
   "WEEKEND_2026-11-28": true,
   "BCH/USDT (Binance 1D)|EXIT|2026-11-28": true,
-  "WEEKEND_2026-11-29": true
+  "WEEKEND_2026-11-29": true,
+  "UNI/USDT (Binance 12H)|EXIT|2026-11-29": true,
+  "ETH/USDT (Binance 12H)|EXIT|2026-11-29": true
 }
