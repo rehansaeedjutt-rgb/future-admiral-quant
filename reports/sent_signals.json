@@ -46,5 +46,9 @@
   "BCH/USDT (Binance 1D)|EXIT|2026-11-28": true,
   "WEEKEND_2026-11-29": true,
   "UNI/USDT (Binance 12H)|EXIT|2026-11-29": true,
-  "ETH/USDT (Binance 12H)|EXIT|2026-11-29": true
+  "ETH/USDT (Binance 12H)|EXIT|2026-11-29": true,
+  "GILD (US Stock 1D)|EXIT|2026-11-30": true,
+  "XBI (US Stock 1D)|EXIT|2026-11-30": true,
+  "RSG (US Stock 1D)|BUY|2026-11-30": true,
+  "WFC (US Stock 1D)|EXIT|2026-11-30": true
 }
