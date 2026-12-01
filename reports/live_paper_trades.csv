@@ -1,0 +1,3 @@
+tier,asset,strategy,exit_reason,entry_time,exit_time,entry_price,exit_price,allocated_usd,pnl_usd,pnl_pct,cash_after_usd
+student_10usd,RSG (US Stock 1D),Connors RSI(2) Extreme (<5),TIME_STOP_7D,2026-11-23T21:51:19.370637+00:00,2026-12-01T07:11:40.188978+00:00,248.061535,251.352405,10.0,0.1327,1.33,10.1327
+pro_100usd,RSG (US Stock 1D),Connors RSI(2) Extreme (<5),TIME_STOP_7D,2026-11-23T21:51:19.370637+00:00,2026-12-01T07:11:40.188978+00:00,248.061535,251.352405,25.0,0.3317,1.33,100.3317
