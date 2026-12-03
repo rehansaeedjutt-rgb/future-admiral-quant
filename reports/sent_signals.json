@@ -63,5 +63,8 @@
   "JPM (US Stock 1D)|EXIT|2026-12-01": true,
   "WFC (US Stock 1D)|EXIT|2026-12-01": true,
   "XRP/USDT (Binance 1D)|EXIT|2026-11-30": true,
-  "RSG (US Stock 1D)|BUY|2026-12-01": true
+  "RSG (US Stock 1D)|BUY|2026-12-01": true,
+  "LLY (US Stock 1D)|EXIT|2026-12-02": true,
+  "UNI/USDT (Binance 12H)|EXIT|2026-12-03": true,
+  "WM (US Stock 1D)|EXIT|2026-12-02": true
 }
