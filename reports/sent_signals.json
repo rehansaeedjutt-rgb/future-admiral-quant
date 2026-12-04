@@ -66,5 +66,9 @@
   "RSG (US Stock 1D)|BUY|2026-12-01": true,
   "LLY (US Stock 1D)|EXIT|2026-12-02": true,
   "UNI/USDT (Binance 12H)|EXIT|2026-12-03": true,
-  "WM (US Stock 1D)|EXIT|2026-12-02": true
+  "WM (US Stock 1D)|EXIT|2026-12-02": true,
+  "KLAC (US Stock 1D)|EXIT|2026-12-03": true,
+  "ADI (US Stock 1D)|EXIT|2026-12-03": true,
+  "AVGO (US Stock 1D)|EXIT|2026-12-03": true,
+  "EMR (US Stock 1D)|EXIT|2026-12-03": true
 }
