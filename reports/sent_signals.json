@@ -70,5 +70,8 @@
   "KLAC (US Stock 1D)|EXIT|2026-12-03": true,
   "ADI (US Stock 1D)|EXIT|2026-12-03": true,
   "AVGO (US Stock 1D)|EXIT|2026-12-03": true,
-  "EMR (US Stock 1D)|EXIT|2026-12-03": true
+  "EMR (US Stock 1D)|EXIT|2026-12-03": true,
+  "PSX (US Stock 1D)|EXIT|2026-12-04": true,
+  "LLY (US Stock 1D)|EXIT|2026-12-04": true,
+  "RSG (US Stock 1D)|EXIT|2026-12-04": true
 }
