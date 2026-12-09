@@ -1,8 +1,8 @@
 # Future Admiral — Live Forward-Test Proof (Original Rules)
-- **Updated (UTC):** `2026-12-08 19:54:42`
+- **Updated (UTC):** `2026-12-09 04:28:42`
 - **Risk Controls:** Hard Max `-4.5%` SL | Breakeven Lock at `+1.5%` | `15%` DD Circuit Breaker | `7D` Time-Stop
 
 | Tier | Start | Live Equity | Net Return | Open Trades | Closed Trades | Win Rate | Circuit Breaker |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Student Tier ($10 Start | 1 Slot) | $10.00 | **$10.09** | +0.85% | 0/1 | 2 | 50.0% | ACTIVE |
-| Pro Tier ($100 Start | 4 Slots) | $100.00 | **$100.21** | +0.21% | 0/4 | 2 | 50.0% | ACTIVE |
+| Student Tier ($10 Start | 1 Slot) | $10.00 | **$10.09** | +0.85% | 1/1 | 2 | 50.0% | ACTIVE |
+| Pro Tier ($100 Start | 4 Slots) | $100.00 | **$100.21** | +0.21% | 1/4 | 2 | 50.0% | ACTIVE |

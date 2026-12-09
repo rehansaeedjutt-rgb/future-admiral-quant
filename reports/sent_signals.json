@@ -83,5 +83,10 @@
   "GD (US Stock 1D)|EXIT|2026-12-08": true,
   "RSG (US Stock 1D)|EXIT|2026-12-08": true,
   "QQQ (US Stock 1D)|EXIT|2026-12-08": true,
-  "AVAX/USDT (Binance 12H)|EXIT|2026-12-08": true
+  "AVAX/USDT (Binance 12H)|EXIT|2026-12-08": true,
+  "XLV (US Stock 1D)|EXIT|2026-12-08": true,
+  "AAPL (US Stock 1D)|EXIT|2026-12-07": true,
+  "RSG (US Stock 1D)|BUY|2026-12-08": true,
+  "GE (US Stock 1D)|EXIT|2026-12-08": true,
+  "CSCO (US Stock 1D)|EXIT|2026-12-03": true
 }
