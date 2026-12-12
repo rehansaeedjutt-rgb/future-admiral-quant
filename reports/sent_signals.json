@@ -103,5 +103,7 @@
   "XLV (US Stock 1D)|BUY|2026-12-11": true,
   "GILD (US Stock 1D)|BUY|2026-12-11": true,
   "CSCO (US Stock 1D)|EXIT|2026-12-11": true,
-  "RSG (US Stock 1D)|BUY|2026-12-11": true
+  "RSG (US Stock 1D)|BUY|2026-12-11": true,
+  "WEEKEND_2026-12-12": true,
+  "TRX/USDT (Binance 1D)|EXIT|2026-12-12": true
 }
