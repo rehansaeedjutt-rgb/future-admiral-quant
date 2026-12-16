@@ -118,5 +118,8 @@
   "AVGO (US Stock 1D)|EXIT|2026-12-15": true,
   "LRCX (US Stock 1D)|EXIT|2026-12-16": true,
   "GE (US Stock 1D)|BUY|2026-12-16": true,
-  "CSCO (US Stock 1D)|EXIT|2026-12-16": true
+  "CSCO (US Stock 1D)|EXIT|2026-12-16": true,
+  "QQQ (US Stock 1D)|EXIT|2026-12-16": true,
+  "UNI/USDT (Binance 12H)|EXIT|2026-12-16": true,
+  "AVAX/USDT (Binance 12H)|EXIT|2026-12-16": true
 }
