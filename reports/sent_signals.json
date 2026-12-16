@@ -113,5 +113,10 @@
   "GILD (US Stock 1D)|BUY|2026-12-14": true,
   "DE (US Stock 1D)|BUY|2026-12-14": true,
   "XLV (US Stock 1D)|BUY|2026-12-14": true,
-  "RSG (US Stock 1D)|BUY|2026-12-14": true
+  "RSG (US Stock 1D)|BUY|2026-12-14": true,
+  "KLAC (US Stock 1D)|EXIT|2026-12-16": true,
+  "AVGO (US Stock 1D)|EXIT|2026-12-15": true,
+  "LRCX (US Stock 1D)|EXIT|2026-12-16": true,
+  "GE (US Stock 1D)|BUY|2026-12-16": true,
+  "CSCO (US Stock 1D)|EXIT|2026-12-16": true
 }
