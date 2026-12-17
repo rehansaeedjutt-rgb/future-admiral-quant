@@ -2,7 +2,7 @@
   "student_10usd": {
     "tier_name": "Student Tier ($10 Start | 1 Slot)",
     "created_at": "2026-11-23T19:00:25.462321+00:00",
-    "updated_at": "2026-12-17T17:03:32.340708+00:00",
+    "updated_at": "2026-12-17T21:00:23.771486+00:00",
     "starting_balance_usd": 10.0,
     "cash_usd": 0.0,
     "peak_equity_usd": 10.2479,
@@ -28,9 +28,9 @@
   "pro_100usd": {
     "tier_name": "Pro Tier ($100 Start | 4 Slots)",
     "created_at": "2026-11-23T19:00:25.462321+00:00",
-    "updated_at": "2026-12-17T17:03:32.340708+00:00",
+    "updated_at": "2026-12-17T21:00:23.771486+00:00",
     "starting_balance_usd": 100.0,
-    "cash_usd": 24.0799,
+    "cash_usd": 48.7814,
     "peak_equity_usd": 100.6197,
     "circuit_breaker_tripped": false,
     "max_slots": 4,
@@ -56,21 +56,10 @@
         "breakeven_locked": false,
         "allocated_usd": 24.0799,
         "qty": 0.09988299372144839
-      },
-      {
-        "asset": "GE (US Stock 1D)",
-        "strategy": "3-Bar Panic Pullback (Quick Exit)",
-        "entry_time": "2026-12-16T17:45:29.732355+00:00",
-        "entry_price": 323.354305,
-        "stop_loss": 324.001014,
-        "take_profit": 349.6651,
-        "breakeven_locked": true,
-        "allocated_usd": 24.0799,
-        "qty": 0.07446908739934667
       }
     ],
-    "closed_trades": 6,
-    "wins": 1,
-    "realized_pnl_usd": -4.3312
+    "closed_trades": 7,
+    "wins": 2,
+    "realized_pnl_usd": -3.7096
   }
 }
