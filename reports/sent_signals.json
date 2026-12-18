@@ -125,5 +125,9 @@
   "ETH/USDT (Binance 12H)|EXIT|2026-12-17": true,
   "LTC/USDT (Binance 12H)|EXIT|2026-12-17": true,
   "SOL/USDT (Binance 1D)|EXIT|2026-12-17": true,
-  "GE (US Stock 1D)|EXIT|2026-12-17": true
+  "GE (US Stock 1D)|EXIT|2026-12-17": true,
+  "SHOP (US Stock 1D)|EXIT|2026-12-17": true,
+  "UNI/USDT (Binance 12H)|EXIT|2026-12-18": true,
+  "AVAX/USDT (Binance 12H)|EXIT|2026-12-18": true,
+  "TRX/USDT (Binance 1D)|EXIT|2026-12-18": true
 }
