@@ -17,7 +17,7 @@
       "final_equity": 12239.25,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:02:20.196430+00:00",
+      "updated_at": "2026-12-20T17:37:22.816008+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
@@ -36,17 +36,17 @@
       "final_equity": 15665.29,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:02:04.253517+00:00",
+      "updated_at": "2026-12-20T17:37:14.288329+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
       "asset": "UNI/USDT (Binance 12H)",
       "strategy": "Connors RSI(2) Extreme (<5)",
-      "price": 4.5,
+      "price": 4.48,
       "status": "EXIT / SELL",
       "candle_date": "2026-12-20",
-      "stop_loss": 4.1964,
-      "take_profit": 5.0033,
+      "stop_loss": 4.164,
+      "take_profit": 5.0014,
       "total_trades": 22,
       "win_rate": 81.82,
       "profit_factor": 5.87,
@@ -55,7 +55,7 @@
       "final_equity": 13069.97,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:01:09.210360+00:00",
+      "updated_at": "2026-12-20T17:36:38.556316+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
@@ -74,7 +74,7 @@
       "final_equity": 12960.35,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:01:35.227681+00:00",
+      "updated_at": "2026-12-20T17:36:58.652180+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -93,7 +93,7 @@
       "final_equity": 13899.14,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:01:37.914540+00:00",
+      "updated_at": "2026-12-20T17:37:00.072485+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -112,7 +112,7 @@
       "final_equity": 14321.37,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:02:17.019894+00:00",
+      "updated_at": "2026-12-20T17:37:21.202161+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -131,7 +131,7 @@
       "final_equity": 11929.76,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T12:59:16.264765+00:00",
+      "updated_at": "2026-12-20T17:35:13.540005+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -140,8 +140,8 @@
       "price": 0.13,
       "status": "EXIT / SELL",
       "candle_date": "2026-12-20",
-      "stop_loss": 0.1254,
-      "take_profit": 0.1443,
+      "stop_loss": 0.1262,
+      "take_profit": 0.1463,
       "total_trades": 19,
       "win_rate": 73.68,
       "profit_factor": 2.24,
@@ -150,7 +150,7 @@
       "final_equity": 11162.73,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:00:43.658941+00:00",
+      "updated_at": "2026-12-20T17:36:18.875525+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -169,7 +169,7 @@
       "final_equity": 13964.11,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:02:21.356497+00:00",
+      "updated_at": "2026-12-20T17:37:23.508852+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -188,7 +188,7 @@
       "final_equity": 12827.36,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:01:40.695980+00:00",
+      "updated_at": "2026-12-20T17:37:01.576242+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -207,7 +207,7 @@
       "final_equity": 13408.84,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:01:36.375745+00:00",
+      "updated_at": "2026-12-20T17:36:59.257812+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -216,8 +216,8 @@
       "price": 6.04,
       "status": "FLAT / STANDBY",
       "candle_date": "2026-12-20",
-      "stop_loss": 5.7266,
-      "take_profit": 6.5543,
+      "stop_loss": 5.7075,
+      "take_profit": 6.5861,
       "total_trades": 25,
       "win_rate": 72.0,
       "profit_factor": 6.0,
@@ -226,7 +226,7 @@
       "final_equity": 12960.55,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:00:45.940636+00:00",
+      "updated_at": "2026-12-20T17:36:20.644792+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -245,7 +245,7 @@
       "final_equity": 11832.54,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2026-12-20T13:01:47.961759+00:00",
+      "updated_at": "2026-12-20T17:37:05.457249+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     }
   ]
