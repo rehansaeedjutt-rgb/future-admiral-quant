@@ -139,5 +139,7 @@
   "NEAR/USDT (Binance 1D)|EXIT|2026-12-18": true,
   "WEEKEND_2026-12-20": true,
   "FET/USDT (Binance 12H)|EXIT|2026-12-20": true,
-  "LTC/USDT (Binance 12H)|EXIT|2026-12-18": true
+  "LTC/USDT (Binance 12H)|EXIT|2026-12-18": true,
+  "UNI/USDT (Binance 12H)|EXIT|2026-12-20": true,
+  "ADA/USDT (Binance 12H)|EXIT|2026-12-20": true
 }
