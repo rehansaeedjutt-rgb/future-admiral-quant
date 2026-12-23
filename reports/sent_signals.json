@@ -151,5 +151,7 @@
   "DUK (US Stock 1D)|EXIT|2026-12-17": true,
   "UNI/USDT (Binance 12H)|EXIT|2026-12-22": true,
   "TRX/USDT (Binance 1D)|EXIT|2026-12-22": true,
-  "WFC (US Stock 1D)|EXIT|2026-12-22": true
+  "WFC (US Stock 1D)|EXIT|2026-12-22": true,
+  "TRX/USDT (Binance 1D)|EXIT|2026-12-23": true,
+  "WFC (US Stock 1D)|EXIT|2026-12-23": true
 }
