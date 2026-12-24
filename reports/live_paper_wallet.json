@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-23T19:00:25.462321+00:00",
-  "updated_at": "2026-12-24T07:02:40.661079+00:00",
+  "updated_at": "2026-12-24T14:37:03.520488+00:00",
   "starting_balance_usd": 10.0,
   "cash_usd": 0.0,
   "open_position": {
@@ -8,9 +8,9 @@
     "strategy": "Connors RSI(2) Extreme (<5)",
     "entry_time": "2026-12-18T16:28:43.050070+00:00",
     "entry_price": 1311.258943,
-    "stop_loss": 1259.7132,
+    "stop_loss": 1313.881461,
     "take_profit": 1392.4246,
-    "breakeven_locked": false,
+    "breakeven_locked": true,
     "allocated_usd": 9.8299,
     "qty": 0.007496536100839594
   },
