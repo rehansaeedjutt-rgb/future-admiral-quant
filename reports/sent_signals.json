@@ -173,5 +173,8 @@
   "FET/USDT (Binance 12H)|EXIT|2026-12-25": true,
   "WEEKEND_2026-12-26": true,
   "UNI/USDT (Binance 12H)|EXIT|2026-12-26": true,
-  "LTC/USDT (Binance 12H)|EXIT|2026-12-26": true
+  "LTC/USDT (Binance 12H)|EXIT|2026-12-26": true,
+  "WEEKEND_2026-12-27": true,
+  "UNI/USDT (Binance 12H)|EXIT|2026-12-27": true,
+  "TRX/USDT (Binance 1D)|EXIT|2026-12-27": true
 }
