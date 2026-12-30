@@ -191,5 +191,9 @@
   "AVGO (US Stock 1D)|EXIT|2026-12-29": true,
   "CSCO (US Stock 1D)|EXIT|2026-12-29": true,
   "GE (US Stock 1D)|EXIT|2026-12-29": true,
-  "UNI/USDT (Binance 12H)|EXIT|2026-12-30": true
+  "UNI/USDT (Binance 12H)|EXIT|2026-12-30": true,
+  "GD (US Stock 1D)|EXIT|2026-12-30": true,
+  "AVAX/USDT (Binance 12H)|EXIT|2026-12-30": true,
+  "QQQ (US Stock 1D)|EXIT|2026-12-30": true,
+  "GE (US Stock 1D)|EXIT|2026-12-30": true
 }
