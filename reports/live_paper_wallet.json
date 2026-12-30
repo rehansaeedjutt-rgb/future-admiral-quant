@@ -1,9 +1,19 @@
 {
   "created_at": "2026-11-23T19:00:25.462321+00:00",
-  "updated_at": "2026-12-30T14:50:29.299624+00:00",
+  "updated_at": "2026-12-30T21:01:07.635360+00:00",
   "starting_balance_usd": 10.0,
-  "cash_usd": 10.0718,
-  "open_position": null,
+  "cash_usd": 0.0,
+  "open_position": {
+    "asset": "DUK (US Stock 1D)",
+    "strategy": "IBS + RSI(2) Institutional Snapback",
+    "entry_time": "2026-12-30T21:01:07.635360+00:00",
+    "entry_price": 128.141925,
+    "stop_loss": 124.7591,
+    "take_profit": 132.9748,
+    "breakeven_locked": false,
+    "allocated_usd": 10.0718,
+    "qty": 0.07859878802351376
+  },
   "closed_trades": 6,
   "wins": 3,
   "realized_pnl_usd": 0.0718
