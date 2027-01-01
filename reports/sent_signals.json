@@ -202,5 +202,7 @@
   "TRX/USDT (Binance 1D)|EXIT|2026-12-29": true,
   "GE (US Stock 1D)|BUY|2026-12-31": true,
   "BCH/USDT (Binance 1D)|EXIT|2026-12-31": true,
-  "GD (US Stock 1D)|EXIT|2026-12-31": true
+  "GD (US Stock 1D)|EXIT|2026-12-31": true,
+  "UNI/USDT (Binance 12H)|EXIT|2027-01-01": true,
+  "TRX/USDT (Binance 1D)|EXIT|2027-01-01": true
 }
