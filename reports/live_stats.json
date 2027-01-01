@@ -4,11 +4,11 @@
     {
       "asset": "UNI/USDT (Binance 12H)",
       "strategy": "Connors RSI(2) Extreme (<5)",
-      "price": 4.85,
+      "price": 4.86,
       "status": "EXIT / SELL",
       "candle_date": "2027-01-01",
-      "stop_loss": 4.5207,
-      "take_profit": 5.3881,
+      "stop_loss": 4.5291,
+      "take_profit": 5.4008,
       "total_trades": 23,
       "win_rate": 91.3,
       "profit_factor": 7.58,
@@ -17,7 +17,7 @@
       "final_equity": 13809.83,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:00:36.438983+00:00",
+      "updated_at": "2027-01-01T10:32:38.053125+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
@@ -36,7 +36,7 @@
       "final_equity": 11319.65,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:16.915432+00:00",
+      "updated_at": "2027-01-01T10:33:07.031902+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
@@ -55,7 +55,7 @@
       "final_equity": 12239.25,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:33.297635+00:00",
+      "updated_at": "2027-01-01T10:33:16.719768+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
@@ -74,7 +74,7 @@
       "final_equity": 16380.71,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:21.483100+00:00",
+      "updated_at": "2027-01-01T10:33:09.734189+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
@@ -93,17 +93,17 @@
       "final_equity": 17601.1,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:00:59.911384+00:00",
+      "updated_at": "2027-01-01T10:32:56.888290+00:00",
       "tier": "TIER 1 (80%+ ELITE)"
     },
     {
       "asset": "AVAX/USDT (Binance 12H)",
       "strategy": "Connors RSI(2) Extreme (<5)",
-      "price": 5.51,
+      "price": 5.59,
       "status": "FLAT / STANDBY",
       "candle_date": "2027-01-01",
-      "stop_loss": 5.1963,
-      "take_profit": 6.0249,
+      "stop_loss": 5.2789,
+      "take_profit": 6.1086,
       "total_trades": 26,
       "win_rate": 76.92,
       "profit_factor": 8.48,
@@ -112,7 +112,7 @@
       "final_equity": 13539.91,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:00:15.449610+00:00",
+      "updated_at": "2027-01-01T10:32:21.102162+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -131,7 +131,7 @@
       "final_equity": 11621.53,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:06.782451+00:00",
+      "updated_at": "2027-01-01T10:33:00.952346+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -150,7 +150,7 @@
       "final_equity": 13397.3,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:09.425754+00:00",
+      "updated_at": "2027-01-01T10:33:02.545304+00:00",
       "tier": "TIER 2 (75%-79% STRONG)"
     },
     {
@@ -159,8 +159,8 @@
       "price": 0.29,
       "status": "EXIT / SELL",
       "candle_date": "2027-01-01",
-      "stop_loss": 0.2746,
-      "take_profit": 0.3055,
+      "stop_loss": 0.275,
+      "take_profit": 0.3062,
       "total_trades": 47,
       "win_rate": 74.47,
       "profit_factor": 1.72,
@@ -169,7 +169,7 @@
       "final_equity": 11776.23,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T02:58:52.676911+00:00",
+      "updated_at": "2027-01-01T10:31:17.743773+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -188,7 +188,7 @@
       "final_equity": 14234.57,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:30.928031+00:00",
+      "updated_at": "2027-01-01T10:33:15.321545+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -207,7 +207,7 @@
       "final_equity": 14279.33,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:01.899904+00:00",
+      "updated_at": "2027-01-01T10:32:58.071154+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -226,17 +226,17 @@
       "final_equity": 11514.39,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:28.675946+00:00",
+      "updated_at": "2027-01-01T10:33:13.996902+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
       "asset": "LTC/USDT (Binance 12H)",
       "strategy": "Connors RSI(2) Extreme (<5)",
-      "price": 40.13,
+      "price": 39.91,
       "status": "FLAT / STANDBY",
       "candle_date": "2027-01-01",
-      "stop_loss": 38.0161,
-      "take_profit": 43.6532,
+      "stop_loss": 37.7596,
+      "take_profit": 43.4939,
       "total_trades": 43,
       "win_rate": 72.09,
       "profit_factor": 4.97,
@@ -245,7 +245,7 @@
       "final_equity": 16668.92,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:00:26.153543+00:00",
+      "updated_at": "2027-01-01T10:32:29.745907+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -254,8 +254,8 @@
       "price": 0.07,
       "status": "FLAT / STANDBY",
       "candle_date": "2027-01-01",
-      "stop_loss": 0.0667,
-      "take_profit": 0.0803,
+      "stop_loss": 0.0672,
+      "take_profit": 0.081,
       "total_trades": 32,
       "win_rate": 71.88,
       "profit_factor": 1.76,
@@ -264,7 +264,7 @@
       "final_equity": 10669.61,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:00:59.619164+00:00",
+      "updated_at": "2027-01-01T10:32:56.726246+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     },
     {
@@ -283,7 +283,7 @@
       "final_equity": 11988.28,
       "max_risk_usd": 100.0,
       "ai_verdict": "NOT_TRIGGERED ? STANDBY (Dual-AI runs only on live BUY signals)",
-      "updated_at": "2027-01-01T03:01:32.136090+00:00",
+      "updated_at": "2027-01-01T10:33:16.050153+00:00",
       "tier": "TIER 3 (70%-74% VERIFIED)"
     }
   ]
